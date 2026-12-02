@@ -12,8 +12,8 @@ Hands-on Kubernetes notes, installation scripts, and troubleshooting logs from m
 | Day | Topic | Notes & Scripts | Status |
 |---|---|---|---|
 | Day 01 | Kubernetes Installation (`kubeadm`, `kubelet`, `kubectl`), Basic Commands & Troubleshooting | [day-01](./day-01/README.md) | Done |
-| Day 02 | Bootstrapping a Single-Node Cluster (`kubeadm init` & CNI) | — | Upcoming |
-| Day 03 | Pods & Basic `kubectl` Workflows | — | Upcoming |
+| Day 02 | Bootstrapping a Single-Node Cluster (`kubeadm init`, Flannel CNI & First Pod) | [day-02](./day-02/README.md) | Done |
+| Day 03 | Pods & Declarative YAML Manifests | — | Upcoming |
 
 ---
 
@@ -22,8 +22,12 @@ Hands-on Kubernetes notes, installation scripts, and troubleshooting logs from m
 ```text
 k8s-lab/
 ├── README.md
-└── day-01/
+├── day-01/
+│   ├── README.md
+│   ├── install-k8s-centos10.sh
+│   └── troubleshooting.md
+└── day-02/
     ├── README.md
-    ├── install-k8s-centos10.sh
+    ├── init-cluster.sh
     └── troubleshooting.md
 ```
